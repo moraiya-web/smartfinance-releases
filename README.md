@@ -4,7 +4,7 @@ An Android app that tracks personal money automatically from bank SMS and notifi
 
 ## Download
 
-**[Download the latest APK](https://github.com/moraiya-web/smartfinance-releases/releases/download/v2.3.0.1/SmartFinance.apk)**
+**[Download the latest APK](https://github.com/moraiya-web/smartfinance-releases/releases/download/v2.3.1.2/SmartFinance.apk)**
 
 Requires Android 7.0 or higher.
 
